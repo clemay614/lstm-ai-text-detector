@@ -21,7 +21,7 @@ human-written and ChatGPT 3.5 responses across ~24,000 prompts
 AI-generated text from GPT-4, Claude, and Gemini used for combined model training
 - **Kaggle holdout datasets** — used for out-of-distribution evaluation only
 
-## Included Functions
+## Included Functions (everything within model_lstm.ipynb file)
 - Load in all relevant datasets
 - Tokenize all text and create a vocabulary class encompassing the 30,000 most common words from the dataset
 - Split data into 80/10/10 train/test/validation split
